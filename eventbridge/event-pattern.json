@@ -1,0 +1,11 @@
+{
+  "source": ["aws.sts"],
+  "detail-type": ["AWS API Call via CloudTrail"],
+  "detail": {
+    "eventSource": ["sts.amazonaws.com"],
+    "eventName": ["GetCallerIdentity"],
+    "userIdentity": {
+      "arn": ["arn:aws:iam::Add Your AWS Account Id Here:user/honeypot_token"]
+    }
+  }
+}
